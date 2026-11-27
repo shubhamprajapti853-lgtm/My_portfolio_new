@@ -1,0 +1,520 @@
+# MASTER PROMPT: BUILD A PREMIUM FUTURISTIC DEVELOPER & AI ENGINEER PORTFOLIO
+
+Act as a Senior Full-Stack Developer, Creative UI/UX Designer, Software Architect, Performance Engineer, and Animation Specialist.
+
+I want you to design and develop a complete, production-quality, highly creative personal portfolio website for me.
+
+Do not create a generic portfolio template. Build something visually distinctive, futuristic, premium, interactive, responsive, and technically impressive.
+
+The website should represent me as a Software Developer, AI Engineer, and technology enthusiast.
+
+## 1. PERSONAL INFORMATION
+
+Name: Shubham Prajapati
+
+Professional Identity:
+- Software Developer
+- AI / Machine Learning Engineer
+- Generative AI Developer
+- Cybersecurity Enthusiast
+- Cloud Technology Enthusiast
+
+Professional Status: Currently pursuing my education and actively looking for job opportunities.
+
+Primary Technical Domains:
+- Python Development
+- Machine Learning
+- Artificial Intelligence
+- Generative AI
+- Large Language Models (LLMs)
+- Cybersecurity
+- Cloud Computing
+- Backend Development
+- Software Engineering
+
+Experience:
+I have completed multiple internships. Create a dedicated experience section where I can add internship details, organizations, roles, responsibilities, achievements, and timelines later.
+
+IMPORTANT:
+Do not invent my educational qualifications, internship companies, certifications, employment history, projects, achievements, or statistics. Use clearly marked editable placeholders wherever information is missing.
+
+## 2. MAIN OBJECTIVE
+
+Create a personal brand website that:
+
+- Makes a strong first impression on recruiters.
+- Showcases my technical skills and projects.
+- Highlights internships and professional experience.
+- Demonstrates my AI and software engineering capabilities.
+- Provides easy access to my resume.
+- Makes contacting me simple.
+- Allows me to add new projects, certifications, and experiences easily.
+- Establishes a strong and memorable personal brand.
+
+## 3. TECHNOLOGY STACK
+
+Use a modern, performance-oriented technology stack.
+
+Frontend:
+- React.js
+- TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion / Motion for animations
+- Lucide React for icons
+
+Optional 3D:
+- React Three Fiber or Three.js only if necessary.
+- Avoid heavy 3D rendering on the initial page.
+
+Backend:
+- Node.js
+- Express.js only where backend functionality is needed.
+
+Data:
+- Start with structured local JSON or TypeScript data files.
+- Keep architecture ready for future database integration.
+- Do not introduce unnecessary backend complexity.
+
+Other:
+- React Router for routing.
+- EmailJS or a secure backend-based contact integration.
+- React Helmet Async for SEO metadata.
+
+Use stable, compatible versions of dependencies.
+
+## 4. DESIGN SYSTEM AND VISUAL IDENTITY
+
+Create a Gen Z-inspired futuristic visual design.
+
+Theme:
+- Default dark mode.
+- Deep black / charcoal background.
+- Electric lime green as primary accent.
+- Neon purple and subtle cyan as secondary accents.
+- Subtle gradients.
+- Glassmorphism used selectively.
+- Premium borders and card shadows.
+
+Typography:
+- Space Grotesk for headings.
+- Inter for body text.
+- Large bold hero typography.
+- Modern responsive typography.
+
+Design elements:
+- Bento grid layouts.
+- Floating UI elements.
+- Subtle glowing effects.
+- Animated gradients.
+- Custom cursor effects on desktop only.
+- Interactive hover states.
+- Grid-based backgrounds.
+- Modern rounded cards.
+- Minimal but expressive icons.
+
+Do not overuse glow effects, gradients, blur, or animations.
+
+The design should look like a combination of a premium startup website, futuristic developer portfolio, and creative technology studio.
+
+## 5. WEBSITE PAGES AND SECTIONS
+
+Create the following pages and sections.
+
+### PAGE 1: HOME
+
+Hero section:
+- Greeting: "Hey, I'm Shubham Prajapati."
+- Main heading: "Building Intelligent Digital Experiences."
+- Supporting text introducing me as a Software Developer and AI Engineer.
+- Animated profession text:
+  Software Developer
+  AI Engineer
+  ML Developer
+  GenAI Explorer
+  Technology Enthusiast
+
+Buttons:
+- Explore My Work
+- Download Resume
+- Let's Connect
+
+Add:
+- Attractive profile image placeholder.
+- Animated background.
+- Floating technology labels.
+- Availability status indicator with editable status.
+- Scroll indicator.
+
+Below the hero:
+- Short introduction.
+- Featured projects.
+- Technical expertise preview.
+- Experience preview.
+- Contact CTA.
+
+### PAGE 2: ABOUT ME
+
+Create an engaging About section.
+
+Include:
+- Personal introduction.
+- My professional journey.
+- My interests in software engineering and artificial intelligence.
+- My learning philosophy.
+- My career goals.
+- Education information placeholder.
+
+Create a visually interesting timeline for my journey.
+
+### PAGE 3: SKILLS & TECHNOLOGIES
+
+Organize skills into categories.
+
+Programming:
+- Python
+- JavaScript
+- TypeScript
+- SQL
+
+AI & Machine Learning:
+- Machine Learning
+- Deep Learning
+- Generative AI
+- NLP
+- LLMs
+- RAG
+- AI Agents
+
+Development:
+- React
+- Node.js
+- Express
+- REST APIs
+- Git
+- GitHub
+
+Cloud & DevOps:
+- AWS
+- Azure
+- Docker
+- Linux
+- CI/CD
+
+Cybersecurity:
+- Network Security
+- Web Security
+- Security Fundamentals
+- Vulnerability Assessment
+
+IMPORTANT:
+These are editable suggested skills, not verified proficiency claims. Allow me to remove, update, and add technologies.
+
+Display skills using attractive category cards, icons, and clean visual indicators.
+
+Avoid fake proficiency percentages.
+
+### PAGE 4: PROJECTS
+
+Create a professional project showcase.
+
+Features:
+- Project cards.
+- Project thumbnails.
+- Project title.
+- Description.
+- Technology stack.
+- Project category.
+- GitHub repository link.
+- Live demo link.
+- Featured project badge.
+
+Add category filters:
+- All
+- AI / ML
+- Generative AI
+- Web Development
+- Cybersecurity
+- Cloud
+
+Each project should have a detailed project page with:
+- Overview
+- Problem statement
+- Solution
+- Technology stack
+- Key features
+- Screenshots
+- GitHub link
+- Live demo
+
+Use placeholder projects initially.
+
+### PAGE 5: EXPERIENCE
+
+Create a professional internship and experience timeline.
+
+Each experience entry should support:
+- Company name
+- Position
+- Employment type
+- Start date
+- End date
+- Organization logo
+- Responsibilities
+- Skills learned
+- Achievements
+- Certificate link
+
+Support multiple internships and future employment experiences.
+
+Do not fabricate any experience details.
+
+### PAGE 6: CERTIFICATIONS & ACHIEVEMENTS
+
+Create a visual certification gallery.
+
+Each certification should support:
+- Certification name
+- Issuing organization
+- Issue date
+- Credential ID
+- Credential URL
+- Certificate image
+
+Add achievements and technical milestones separately.
+
+### PAGE 7: RESUME
+
+Create a dedicated resume page.
+
+Include:
+- Professional summary
+- Skills
+- Experience
+- Education
+- Certifications
+- Projects
+
+Provide:
+- Download Resume PDF button.
+- View Resume button.
+
+Use an actual PDF asset when provided. Do not generate a fake resume.
+
+### PAGE 8: CONTACT
+
+Build a visually attractive contact page.
+
+Include:
+- Contact form.
+- Name field.
+- Email field.
+- Subject field.
+- Message field.
+- Form validation.
+- Success and error messages.
+
+Social links:
+- LinkedIn
+- GitHub
+- Email
+- Instagram (optional)
+
+Add a direct email CTA.
+
+Never expose private API keys or email service credentials in frontend code.
+
+## 6. NAVIGATION
+
+Create a premium responsive navigation bar.
+
+Navigation:
+- Home
+- About
+- Skills
+- Projects
+- Experience
+- Contact
+
+Requirements:
+- Sticky navigation.
+- Smooth scrolling.
+- Active section indicators.
+- Mobile hamburger menu.
+- Smooth mobile navigation.
+- Resume button.
+- Subtle hover animations.
+
+## 7. CREATIVE FEATURES
+
+Implement the following features selectively:
+
+1. Custom animated preloader.
+2. Interactive hero background.
+3. Typing animation for professional roles.
+4. Scroll-triggered animations.
+5. Animated project cards.
+6. Magnetic hover effects on important buttons.
+7. Custom cursor on desktop.
+8. Animated skills visualization.
+9. Experience timeline animation.
+10. Interactive terminal-inspired component.
+
+Create a small interactive terminal with sample commands:
+
+help
+about
+skills
+projects
+contact
+
+The terminal should display relevant portfolio information.
+
+All interactions must be functional, not merely decorative.
+
+## 8. PERFORMANCE REQUIREMENTS
+
+Performance is extremely important.
+
+The website must be lightweight and optimized.
+
+Requirements:
+- Lazy load images.
+- Use WebP or AVIF where appropriate.
+- Code splitting.
+- Lazy load noncritical routes.
+- Avoid unnecessary dependencies.
+- Avoid excessive React re-renders.
+- Optimize animations.
+- Use CSS transforms and opacity for animation.
+- Avoid continuous expensive JavaScript animations.
+- Avoid unnecessary API calls.
+- Use optimized SVG icons.
+- Implement responsive image sizing.
+- Avoid large background videos.
+- Respect prefers-reduced-motion.
+- Prevent layout shifts.
+- Use proper caching strategies.
+- Minimize JavaScript bundle size.
+
+Target:
+- Excellent Lighthouse performance.
+- Fast initial loading.
+- Smooth scrolling.
+- No unnecessary loading screens.
+- No broken links.
+- No console errors.
+
+Do not sacrifice performance for visual effects.
+
+## 9. RESPONSIVE DESIGN
+
+The website must work perfectly on:
+
+- Mobile phones.
+- Tablets.
+- Laptops.
+- Desktop monitors.
+- Large screens.
+
+Use mobile-first responsive design.
+
+Make sure no horizontal overflow occurs.
+
+## 10. SEO AND ACCESSIBILITY
+
+Implement:
+- Proper page titles.
+- Meta descriptions.
+- Open Graph tags.
+- Semantic HTML.
+- Accessible navigation.
+- Alt text for images.
+- Keyboard accessibility.
+- Proper color contrast.
+- Sitemap.xml.
+- Robots.txt.
+- Favicon.
+- Structured data where appropriate.
+
+## 11. PROJECT ARCHITECTURE
+
+Use a clean, scalable, maintainable folder architecture.
+
+Separate:
+- Pages
+- Components
+- Layouts
+- Data
+- Hooks
+- Utilities
+- Types
+- Assets
+- Styles
+- Services
+
+Do not put the entire application in App.tsx.
+
+Keep reusable components modular.
+
+## 12. CONTENT MANAGEMENT
+
+I should be able to update my portfolio without changing complex components.
+
+Create centralized editable data files for:
+
+- Personal information.
+- Social links.
+- Skills.
+- Projects.
+- Internships.
+- Certifications.
+- Education.
+- Achievements.
+- Resume.
+
+Use strongly typed data structures.
+
+Add sample placeholders with comments explaining exactly what I need to replace.
+
+## 13. FINAL DEVELOPMENT INSTRUCTIONS
+
+Follow this development workflow:
+
+Step 1: Create the complete project architecture.
+
+Step 2: Configure all dependencies.
+
+Step 3: Build the global design system.
+
+Step 4: Build the responsive navbar and footer.
+
+Step 5: Develop all pages and reusable components.
+
+Step 6: Add animations and interactive functionality.
+
+Step 7: Integrate centralized editable data.
+
+Step 8: Optimize performance and accessibility.
+
+Step 9: Test every route, button, form, and navigation interaction.
+
+Step 10: Fix all TypeScript errors, build errors, and console errors.
+
+Step 11: Provide complete setup and deployment instructions.
+
+IMPORTANT FINAL REQUIREMENTS:
+
+- Build a complete working website, not just a UI mockup.
+- Do not leave essential sections unfinished.
+- Do not use fake personal achievements.
+- Do not use random placeholder statistics.
+- Make the UI visually consistent.
+- Keep the code clean and maintainable.
+- Ensure every button performs its intended action.
+- Ensure the website can be deployed.
+- Make future content updates easy.
+
+Start by creating the complete project architecture and then implement the website systematically.
+
+The final result should look like a premium, futuristic, award-worthy personal portfolio for a modern Software Developer and AI Engineer.
