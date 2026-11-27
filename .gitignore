@@ -1,6 +1,9 @@
 # Dependencies
 node_modules/
 
+# Dev / scratch files
+prompt.txt
+
 # Build output
 dist/
 dist-ssr/
