@@ -1,0 +1,12 @@
+feat: production-ready - bug fixes, security hardening and docs update
+
+- Fix: ContactPage button text was placeholder "Direct Email CTA" -> "Send Direct Email"
+- Fix: ResumePage iframe sandbox attribute added for security
+- Feat: contactService.ts - client-side rate limiting (30s) + input sanitization
+- Feat: index.html - full OpenGraph, Twitter Card, robots meta, og:image, apple-touch-icon
+- Feat: vercel.json - upgraded HSTS (2yr), added X-Permitted-Cross-Domain-Policies,
+        COEP header, browsing-topics Permissions-Policy, PDF X-Frame-Options: SAMEORIGIN,
+        fixed CSP for SPA module scripts
+- Fix: sitemap.xml - updated to vercel.app domain, added lastmod and changefreq
+- Fix: robots.txt - updated sitemap URL to vercel.app, added /api/ disallow
+- Docs: README.md - full rewrite with shields, Security section, deployment guide

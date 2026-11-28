@@ -78,6 +78,8 @@ export function ResumePage() {
             <iframe
               src={resumeConfig.pdfPath}
               title="Shubham Prajapati Official Resume PDF"
+              sandbox="allow-scripts allow-same-origin"
+              loading="lazy"
               className="h-[680px] w-full rounded-2xl border border-white/10 bg-white"
             />
           </div>

@@ -185,7 +185,7 @@ export function ContactPage() {
                   className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-lime-neon px-5 py-3 text-sm font-semibold text-obsidian-950 shadow-glow-lime transition-colors hover:bg-lime-soft"
                 >
                   <Mail className="h-4 w-4" aria-hidden="true" />
-                  Direct Email CTA
+                  Send Direct Email
                 </a>
               </div>
             </div>

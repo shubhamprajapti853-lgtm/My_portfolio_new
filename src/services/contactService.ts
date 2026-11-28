@@ -19,9 +19,22 @@ export interface ContactSubmitResult {
  *    sends a POST JSON request without embedding private credentials in the client.
  * 2. Otherwise, opens a pre-filled mailto: draft addressed to Shubham's verified email.
  */
+// Simple in-memory rate limiter (resets on page reload — sufficient for static SPA)
+let _lastSubmitAt = 0;
+const RATE_LIMIT_MS = 30_000; // 30 s between submissions
+
+function sanitize(str: string): string {
+  return str.replace(/[<>]/g, '').trim().slice(0, 2000);
+}
+
 export async function submitContactMessage(
   payload: ContactFormPayload,
 ): Promise<ContactSubmitResult> {
+  const now = Date.now();
+  if (now - _lastSubmitAt < RATE_LIMIT_MS) {
+    throw new Error('Please wait a moment before sending another message.');
+  }
+
   const endpoint = import.meta.env.VITE_CONTACT_ENDPOINT?.trim();
 
   if (endpoint) {
@@ -32,10 +45,10 @@ export async function submitContactMessage(
         Accept: 'application/json',
       },
       body: JSON.stringify({
-        name: payload.name,
-        email: payload.email,
-        subject: payload.subject,
-        message: payload.message,
+        name: sanitize(payload.name),
+        email: sanitize(payload.email),
+        subject: sanitize(payload.subject),
+        message: sanitize(payload.message),
       }),
     });
 
@@ -43,6 +56,7 @@ export async function submitContactMessage(
       throw new Error(`Submission failed with status ${response.status}. Please try direct email.`);
     }
 
+    _lastSubmitAt = now;
     return {
       ok: true,
       mode: 'endpoint',
@@ -50,10 +64,11 @@ export async function submitContactMessage(
     };
   }
 
-  const subject = encodeURIComponent(`[Portfolio] ${payload.subject}`);
+  const subject = encodeURIComponent(`[Portfolio] ${sanitize(payload.subject)}`);
   const body = encodeURIComponent(
-    `Hi Shubham,\n\nMy name is ${payload.name} (${payload.email}).\n\n${payload.message}\n`,
+    `Hi Shubham,\n\nMy name is ${sanitize(payload.name)} (${sanitize(payload.email)}).\n\n${sanitize(payload.message)}\n`,
   );
+  _lastSubmitAt = now;
   window.location.href = `mailto:${personalInfo.email}?subject=${subject}&body=${body}`;
 
   return {

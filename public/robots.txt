@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shubhamprajapati.dev/sitemap.xml
+# Block access to private/internal paths
+Disallow: /api/
+Disallow: /*.json$
+
+Sitemap: https://shubhamprajapati.vercel.app/sitemap.xml
